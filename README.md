@@ -4,7 +4,7 @@ Official code and checkpoints for **DS2ST-LM**, a textless LLM-based direct spee
 
 <!-- TODO: add paper link (arXiv / journal) when available -->
 
-![DS2ST-LM framework](framework.png)
+![DS2ST-LM framework](final-Textless-slam_s2s_informed_init3.pdf)
 
 ## Main contributions
 
