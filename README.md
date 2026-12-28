@@ -1,6 +1,6 @@
 # DS2ST-LM: Textless LLM-Based Speech-to-Speech Translation with Codebook Initialization, Encoder Fusion, and Cross-Attentive Projection
 
-Official code and checkpoints for **DS2ST-LM**, a textless LLM-based direct speech-to-speech translation (S2ST) framework. Frozen Whisper-large-v3 and XLS-R-1B encoders feed a projector, an LLM predicts discrete target-language semantic (S3) speech tokens, and a frozen CosyVoice decoder converts the tokens to speech, conditioned on a reference speaker prompt. No target-language text is used to train the translation model or at inference.
+Official code and checkpoints for **DS2ST-LM**, a textless LLM-based direct speech-to-speech translation (S2ST) framework. Frozen Whisper-large-v3 and XLS-R-1B encoders feed a projector, an LLM predicts discrete target-language semantic (S3) speech tokens, and a frozen Vocoder converts the tokens to speech, conditioned on a reference speaker prompt. No target-language text is used to train the translation model or at inference.
 
 <!-- TODO: add paper link (arXiv / journal) when available -->
 
@@ -63,13 +63,12 @@ External models (download separately):
 |---|---|
 | Speech encoders (frozen) | `openai/whisper-large-v3`, `facebook/wav2vec2-xls-r-1b` |
 | LLM backbone | `Qwen/Qwen2-0.5B` (other LLMs in the paper: Qwen2/2.5/3, Llama3.2, Gemma2, Phi-3.5-mini) |
-| Speech decoder (frozen) | CosyVoice (S3 tokenizer and token-to-speech decoder) |
+| Speech decoder (frozen) | (S3 tokenizer and token-to-speech decoder) |
 | ASR for ASR-BLEU | `nvidia/parakeet-tdt-0.6b-v3` |
 | Semantic evaluation | `Unbabel/XCOMET-XXL` |
 | Naturalness | UTMOSv2 |
 | Speaker similarity | `microsoft/wavlm-base-plus-sv` |
 
-<!-- TODO: add CosyVoice setup / version used -->
 
 ## Data
 
