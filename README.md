@@ -4,7 +4,7 @@ Official code and checkpoints for **DS2ST-LM**, a textless LLM-based direct spee
 
 <!-- TODO: add paper link (arXiv / journal) when available -->
 
-![DS2ST-LM framework](final-Textless-slam_s2s_informed_init3.pdf)
+![DS2ST-LM framework](final-Textless-slam_s2s_informed_init3.png)
 
 ## Main contributions
 
@@ -21,7 +21,7 @@ Official code and checkpoints for **DS2ST-LM**, a textless LLM-based direct spee
 
 **Cross-attentive projectors.** The local projector lets each compressed frame group attend to its original frames (optional overlap and gate cap); the hierarchical projector adds a gated global self-attention stage.
 
-![Local and hierarchical cross-attentive projectors](projector_v9.pdf)
+![Local and hierarchical cross-attentive projectors](projector_v9.jpg)
 
 ## Results (summary)
 
