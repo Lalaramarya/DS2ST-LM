@@ -113,7 +113,7 @@ pip install -U huggingface_hub
 huggingface-cli download latentvector/DS2ST-LM checkpoints/model_full.pt --local-dir ./ckpt
 ```
 
-The speech encoders (Whisper-large-v3, XLS-R-1B) and the CosyVoice decoder are frozen and are not included in the checkpoints.
+The speech encoders (Whisper-large-v3, XLS-R-1B) and the Vocoder are frozen and are not included in the checkpoints.
 
 ## Training
 
